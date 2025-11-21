@@ -1,0 +1,96 @@
+/* Background */
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    font-family: "Poppins", sans-serif;
+}
+
+/* Glassmorphism Card */
+.container {
+    width: 350px;
+    padding: 30px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.15);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+    backdrop-filter: blur(10px);
+    color: white;
+    text-align: center;
+}
+
+/* Title */
+.container h2 {
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+/* Floating Label Inputs */
+.input-group {
+    position: relative;
+    margin-bottom: 22px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 10px;
+    margin: 5px 0;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    background: rgba(255,255,255,0.2);
+    color: white;
+    font-size: 16px;
+}
+
+.input-group input:focus {
+    background: rgba(255,255,255,0.3);
+}
+
+/* Labels */
+.input-group label {
+    position: absolute;
+    left: 12px;
+    top: 14px;
+    color: #eee;
+    pointer-events: none;
+    transition: 0.3s;
+}
+
+/* Float label up */
+.input-group input:focus + label,
+.input-group input:not(:placeholder-shown) + label {
+    top: -10px;
+    left: 8px;
+    font-size: 12px;
+    color: #ffd;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    background: #fff;
+    color: #2575fc;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #f1f1f1;
+}
+
+/* Success Message */
+#message {
+    margin-top: 15px;
+    font-size: 15px;
+    font-weight: bold;
+    opacity: 0;
+    transition: 0.4s;
+}
